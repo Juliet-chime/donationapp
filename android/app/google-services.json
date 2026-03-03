@@ -15,7 +15,8 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCQP19whEJ_o-mPtLodoo0E9rnrgrVMhvg"
+          "current_key": "AIzaS......"
+          //remember to use the real firebase key from google console
         }
       ],
       "services": {
